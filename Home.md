@@ -1,6 +1,6 @@
 Welcome to the TrinityCore Custom Changes wiki!
 
 Here's a list of all branches, a short description about them and a link to the dynamically generated diff (thanks to GitHub branch compare)
-* [3.3.5-base_patch](https://github.com/TrinityCoreCustomChanges/TrinityCore/tree/3.3.5-base_patch)
-  * [3.3.5-tele_npc_3](https://github.com/TrinityCoreCustomChanges/TrinityCore/tree/3.3.5-tele_npc_3)
-* [3.3.5-custom_link](https://github.com/TrinityCoreCustomChanges/TrinityCore/tree/3.3.5-custom_links)
+* [3.3.5-base_patch](https://github.com/TrinityCoreCustomChanges/TrinityCore/tree/3.3.5-base_patch) [compare](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5...TrinityCoreCustomChanges:3.3.5-base_patch) [diff](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5...TrinityCoreCustomChanges:3.3.5-base_patch.diff) changes required by the branches below
+  * [3.3.5-tele_npc_3](https://github.com/TrinityCoreCustomChanges/TrinityCore/tree/3.3.5-tele_npc_3) [compare](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5-base_patch...TrinityCoreCustomChanges:3.3.5-tele_npc_3) [diff](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5-base_patch...TrinityCoreCustomChanges:3.3.5-tele_npc_3) Tele NPC 3
+* [3.3.5-custom_link](https://github.com/TrinityCoreCustomChanges/TrinityCore/tree/3.3.5-custom_links) [compare](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5...TrinityCoreCustomChanges:3.3.5-custom_links) [diff](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5...TrinityCoreCustomChanges:3.3.5-custom_links.diff) Adds support to links with colored names
