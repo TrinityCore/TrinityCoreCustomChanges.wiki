@@ -1,6 +1,7 @@
 Welcome to the TrinityCore Custom Changes wiki!
 
-Here's a list of all branches, a short description about them and a link to the dynamically generated diff (thanks to GitHub branch compare)
+Here's a list of all branches, a short description about them and a link to the dynamically generated diff (thanks to GitHub branch compare). Feel free to open a PR targeting 3.3.5 or master and asking to include it as branch, or open a PR targeting any existing branch to improve it.
+
 * [3.3.5-base_patch](https://github.com/TrinityCoreCustomChanges/TrinityCore/tree/3.3.5-base_patch) [compare](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5...TrinityCoreCustomChanges:3.3.5-base_patch) [diff](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5...TrinityCoreCustomChanges:3.3.5-base_patch.diff) changes required by the branches below
   * [3.3.5-passive_anticheat](https://github.com/TrinityCoreCustomChanges/TrinityCore/tree/3.3.5-passive_anticheat) [compare](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5-base_patch...TrinityCoreCustomChanges:3.3.5-passive_anticheat) [diff](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5-base_patch...TrinityCoreCustomChanges:3.3.5-passive_anticheat.diff) Passive Anticheat
   * [3.3.5-pvpranks](https://github.com/TrinityCoreCustomChanges/TrinityCore/tree/3.3.5-pvpranks) [compare](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5-base_patch...TrinityCoreCustomChanges:3.3.5-pvpranks) [diff](https://github.com/TrinityCoreCustomChanges/TrinityCore/compare/3.3.5-base_patch...TrinityCoreCustomChanges:3.3.5-pvpranks.diff) PvP Ranks
