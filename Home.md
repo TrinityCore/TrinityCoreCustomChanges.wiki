@@ -8,3 +8,7 @@ Here's a list of all branches, a short description about them and a link to the 
   * [3.3.5-tele_npc_3](https://github.com/TrinityCore/TrinityCoreCustomChanges/tree/3.3.5-tele_npc_3) [compare](https://github.com/TrinityCore/TrinityCoreCustomChanges/compare/3.3.5-base_patch...3.3.5-tele_npc_3) [diff](https://github.com/TrinityCore/TrinityCoreCustomChanges/compare/3.3.5-base_patch...3.3.5-tele_npc_3.diff) Tele NPC 3  
 * [3.3.5-blink](https://github.com/TrinityCore/TrinityCoreCustomChanges/tree/3.3.5-blink) [compare](https://github.com/TrinityCore/TrinityCoreCustomChanges/compare/3.3.5...3.3.5-blink) [diff](https://github.com/TrinityCore/TrinityCoreCustomChanges/compare/3.3.5...3.3.5-blink.diff) Improves blink so players don't fall anymore under the map
 * [3.3.5-custom_link](https://github.com/TrinityCore/TrinityCoreCustomChanges/tree/3.3.5-custom_links) [compare](https://github.com/TrinityCore/TrinityCoreCustomChanges/compare/3.3.5...3.3.5-custom_links) [diff](https://github.com/TrinityCore/TrinityCoreCustomChanges/compare/3.3.5...3.3.5-custom_links.diff) Adds support to links with colored names
+
+Clicking on compare will show the modified files and clicking on diff will show a patch version of the changes, updated automatically by GitHub whenever you open the page. That's cool!
+
+https://github.com/TrinityCore/TrinityCore/tree/3.3.5 is merged weekly automatically using https://travis-ci.org/jackpoz/TrinityCoreCron/branches , for example last one is https://travis-ci.org/jackpoz/TrinityCoreCron/builds/503044373 .
