@@ -26,4 +26,4 @@ https://github.com/TrinityCore/TrinityCore/tree/3.3.5 is merged weekly automatic
 * [3.3.5 player item gossip](https://github.com/Rochet2/TrinityCore/tree/playeritemgossip_3.3.5)
 * [3.3.5 reforging](https://github.com/Rochet2/TrinityCore/tree/reforging_3.3.5)
 * [3.3.5 transmogrify](https://github.com/Rochet2/TrinityCore/tree/transmog_3.3.5)
-* [3.3.5 transmogrify vendor}(https://github.com/Rochet2/TrinityCore/tree/transmogvendor_3.3.5)
+* [3.3.5 transmogrify vendor](https://github.com/Rochet2/TrinityCore/tree/transmogvendor_3.3.5)
