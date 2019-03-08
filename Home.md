@@ -17,4 +17,5 @@ https://github.com/TrinityCore/TrinityCore/tree/3.3.5 is merged weekly automatic
 &nbsp;
 
 **Here's a link of common TrinityCore forks not hosted here:**
-* https://github.com/ElunaLuaEngine/ElunaTrinityWotlk
+* [ElunaTrinityWotlk](https://github.com/ElunaLuaEngine/ElunaTrinityWotlk)
+* [dress npc](https://github.com/Rochet2/TrinityCore/tree/dressnpcs_3.3.5)
