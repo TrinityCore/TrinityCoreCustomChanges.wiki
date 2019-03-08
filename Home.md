@@ -18,5 +18,12 @@ https://github.com/TrinityCore/TrinityCore/tree/3.3.5 is merged weekly automatic
 
 **Here's a link of common TrinityCore forks not hosted here:**
 * [ElunaTrinityWotlk](https://github.com/ElunaLuaEngine/ElunaTrinityWotlk)
-* [dress npc](https://github.com/Rochet2/TrinityCore/tree/dressnpcs_3.3.5)
-* [go move](https://github.com/Rochet2/TrinityCore/tree/gomove_3.3.5)
+* [3.3.5 dress npc](https://github.com/Rochet2/TrinityCore/tree/dressnpcs_3.3.5)
+* [3.3.5 go move](https://github.com/Rochet2/TrinityCore/tree/gomove_3.3.5)
+* [3.3.5 multi-trainer](https://github.com/Rochet2/TrinityCore/tree/multitrainer_3.3.5)
+* [3.3.5 multi-vendor](https://github.com/Rochet2/TrinityCore/tree/multivendor_3.3.5)
+* [3.3.5 object scale](https://github.com/Rochet2/TrinityCore/tree/objscale_3.3.5)
+* [3.3.5 player item gossip](https://github.com/Rochet2/TrinityCore/tree/playeritemgossip_3.3.5)
+* [3.3.5 reforging](https://github.com/Rochet2/TrinityCore/tree/reforging_3.3.5)
+* [3.3.5 transmogrify](https://github.com/Rochet2/TrinityCore/tree/transmog_3.3.5)
+* [3.3.5 transmogrify vendor}(https://github.com/Rochet2/TrinityCore/tree/transmogvendor_3.3.5)
