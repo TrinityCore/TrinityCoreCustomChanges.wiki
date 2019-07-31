@@ -11,7 +11,7 @@ Here's a list of all branches, a short description about them and a link to the 
 
 Clicking on compare will show the modified files and clicking on diff will show a patch version of the changes, updated automatically by GitHub whenever you open the page. That's cool!
 
-https://github.com/TrinityCore/TrinityCore/tree/3.3.5 is merged weekly automatically using https://travis-ci.org/jackpoz/TrinityCoreCron/branches , for example last one is https://travis-ci.org/jackpoz/TrinityCoreCron/builds/503044373 .
+https://github.com/TrinityCore/TrinityCore/tree/3.3.5 is merged weekly automatically using https://travis-ci.org/jackpoz/TrinityCoreCron/branches , for example https://travis-ci.org/jackpoz/TrinityCoreCron/builds/503044373 .
 
 &nbsp;
 &nbsp;
