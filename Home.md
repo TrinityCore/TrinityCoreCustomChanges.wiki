@@ -28,4 +28,4 @@ https://github.com/TrinityCore/TrinityCore/tree/3.3.5 is merged weekly automatic
 * [3.3.5 reforging](https://github.com/Rochet2/TrinityCore/tree/reforging_3.3.5)
 * [3.3.5 transmogrify](https://github.com/Rochet2/TrinityCore/tree/transmog_3.3.5)
 * [3.3.5 transmogrify vendor](https://github.com/Rochet2/TrinityCore/tree/transmogvendor_3.3.5)
-* [3.3.5 NPCbots](https://bitbucket.org/trickerer/trinity-bots/src/master/)
+* [3.3.5 NPCbots](https://github.com/trickerer/Trinity-Bots)
